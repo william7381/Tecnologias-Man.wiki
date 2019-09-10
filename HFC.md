@@ -1,28 +1,33 @@
 ### Nombre
 
-Ingres: Hybrid Fiber-Coaxial
+* Ingres: Hybrid Fiber-Coaxial
+* Español: Hibrido de Fibra-Coaxial
 
 ***
 
-Estandar
+### Estandar
 
 
 ***
 
-Velocidad
+### Velocidad
+
 
 ***
 
-Arquitectura
+### Arquitectura
+
 
 ***
 
-Infrestructura
+### Infrestructura
+
 
 ***
 
-Ventajas
+### Ventajas
+
 
 ***
 
-Desventajas
+### Desventajas
