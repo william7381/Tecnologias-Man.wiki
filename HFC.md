@@ -1,1 +1,22 @@
-Welcome to the Tecnologias-Man wiki!
+Estandar
+
+
+***
+
+Velocidad
+
+***
+
+Arquitectura
+
+***
+
+Infrestructura
+
+***
+
+Ventajas
+
+***
+
+Desventajas
