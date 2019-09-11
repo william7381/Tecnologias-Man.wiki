@@ -1,12 +1,11 @@
 ### Nombre
 
 * Ingres: Asymmetric Digital Subscriber Line
-* Español: Línea de abonado digital asimétrica
+* Español: Línea de suscripción digital asimétrica
 
 Descripción
 
-Las líneas de abonado digital, proporcionan una red digital de alta velocidad para el envío de servicios integrados que comunican a la compañía que los ofrece, con el área donde están ubicados los abonados, sin embargo, para el enlace local entre el abonado y la red se sigue implementando una línea analógica con cable par entrelazado con ancho de banda potencial de 1MHz o más.
-Este tipo de red es asimétrica, lo que significa que el ancho de banda de subido es mayor al de bajada, ya que para los abonados es aconsejable la descargar de archivos que la subida de los mismos ya que esta última es menos habitual.
+Es un tipo de linea de suscripcion digtal de tipo asimétrica, lo que significa que el ancho de banda de subido es mayor al de bajada, ya que para los abonados es aconsejable la descargar de archivos que la subida de los mismos ya que esta última es menos habitual.
 
 Generalmente para el envío de la información se establecen 3 canales:
 1. Servicio de voz, conocido como POST: 0 a 25 KHz habitualmente, de los cuales se usan 4 KHz, ya que el resto sirve como separador entre el actual canal de voz y el canal de datos.
