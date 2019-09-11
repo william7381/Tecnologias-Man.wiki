@@ -3,6 +3,8 @@
 * Ingres: 
 * Español: 
 
+### Descripción
+
 ***
 
 ### Estandar
@@ -31,3 +33,7 @@
 ***
 
 ### Desventajas
+
+***
+
+### Referencias
