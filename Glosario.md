@@ -6,5 +6,8 @@ Las líneas de suscripción digital, proporcionan una red digital de alta veloci
 
 * ### Cable par trenzado: 
 
-* ### •	Fibra óptica:
+* ### Medio guiado:
+Envío de datos por medio de cable mas no por medio inalámbrico.
+
+* ### Fibra óptica:
 Es un medio guiado de transmisión de información, que ofrece una de las más altas velocidades a grandes distancias, de tal manera que sea posible el envío de información con un ancho de banda alto.
