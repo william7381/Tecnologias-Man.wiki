@@ -27,7 +27,7 @@ Dentro de la familia FTTx existen distintos tipos de redes cuya diferencia radic
 
 ### Arquitectura
 
-https://github.com/william7381/Tecnologias-Man/issues/2#issue-492561718
+![imagen](https://user-images.githubusercontent.com/20173159/64751355-78bea180-d4e1-11e9-9fe1-45d0205089de.png)
 
 ***
 
