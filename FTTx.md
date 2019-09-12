@@ -13,7 +13,6 @@ Dentro de la familia FTTx existen distintos tipos de redes cuya diferencia radic
 * FTTB (Fiber To The Building): La fibra óptica puede llegar hasta un cuarto de distribución en el edificio donde se encuentra ubicado el usuario.
 * FTTH (Fiber To The Home): La fibra óptica llega directamente hasta el interior de la vivienda permitiendo que el usuario disponga de la mejor calidad del servicio al acceder a este con la alta velocidad de la que dispone la fibra.
 
-
 ***
 
 ### Estandar
@@ -28,6 +27,7 @@ Dentro de la familia FTTx existen distintos tipos de redes cuya diferencia radic
 
 ### Arquitectura
 
+https://github.com/william7381/Tecnologias-Man/issues/2#issue-492561718
 
 ***
 
