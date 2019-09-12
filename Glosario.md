@@ -11,3 +11,11 @@ Envío de datos por medio de cable mas no por medio inalámbrico.
 
 * ### Fibra óptica:
 Es un medio guiado de transmisión de información, que ofrece una de las más altas velocidades a grandes distancias, de tal manera que sea posible el envío de información con un ancho de banda alto.
+
+* ### PON (Passive Optical Network – Red óptica pasiva): 
+
+* ### Splitter (Divisor Óptico Pasivo): Divide 1 señal de fibra óptica en varias señales que genera como salida, de tal manera que se ofrecen servicios a múltiples abonados por medio de una sola fibra ubicada en la cabecera.
+
+* ### OLT (Optical Line Termination – Terminación de la línea óptica): Dispositivo que se ubica en la central de la compañía o en la cabecera de la red, gestiona el tráfico de datos y de este parte el cable principal de fibra que se dirige a los abonados.
+
+* ### ONT (Optical Network Termination – Terminación de la red óptica): Dispositivo que se encuentra en la vivienda del abonado que permite recibir la información que proviene del OLT, usa distintos modos de conexión para permitir que el usuario pueda disfrutar varios servicios.
