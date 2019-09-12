@@ -3,7 +3,7 @@
 * Ingres: Asymmetric Digital Subscriber Line
 * Español: Línea de suscripción digital asimétrica
 
-Descripción
+### Descripción
 
 Es un tipo de linea de suscripcion digtal de tipo asimétrica, lo que significa que el ancho de banda de subido es mayor al de bajada, ya que para los abonados es aconsejable la descargar de archivos que la subida de los mismos ya que esta última es menos habitual.
 
