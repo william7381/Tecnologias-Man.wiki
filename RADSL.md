@@ -9,6 +9,7 @@ Tecnología que se basa en ADSL, pero adaptada al usuario, es decir que este res
 Tiene la particularidad de adaptar la velocidad de transmisión de datos sobre la linea telefónica donde se encuentra instalado el servicio ADSL por medio de un software.
 La diferencia principal con ADSL es precisamente la capacidad de adaptación a las condiciones de la línea, que en el caso de ADSL, solo es posible al momento de inicializar el modem ADSL, mientras que en el caso de RADSL la adaptación se realiza automáticamente cuando el enlace ha sido establecido.
 
+La tecnología RADSL permite una distancia máxima de 5.4 km.
 ***
 
 ### Estandar
