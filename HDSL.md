@@ -51,3 +51,4 @@ HDSL está centrado en la transmisión simétrica de 2 Mbps en distancias de úl
 ### Referencias
 
 https://www.lawebdelprogramador.com/diccionario/1903-HDSL.html
+http://deevelopergato.blogspot.com/2015/03/hdls.html
