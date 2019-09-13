@@ -1,21 +1,24 @@
 ### Nombre
 
-* Ingres: Rate Adaptive Asymmetric Digital Subscriber Line
+* Ingles: Rate Adaptive Asymmetric Digital Subscriber Line
 * Español: Línea de suscripción digital asimétrica con velocidad de adaptativa
 
 ### Descripción
 
 Tecnología que se basa en ADSL, pero adaptada al usuario, es decir que este resulta beneficiado ya que el servicio puede tener distintas tasas de datos (voz, datos, video…) de acuerdo al tipo de comunicación que se requiera y de esta misma manera se adapta el precio.
+Tiene la particularidad de adaptar la velocidad de transmisión de datos sobre la linea telefónica donde se encuentra instalado el servicio ADSL por medio de un software.
+La diferencia principal con ADSL es precisamente la capacidad de adaptación a las condiciones de la línea, que en el caso de ADSL, solo es posible al momento de inicializar el modem ADSL, mientras que en el caso de RADSL la adaptación se realiza automáticamente cuando el enlace ha sido establecido.
 
 ***
 
 ### Estandar
-
+* T1.TR.59-1999
 
 ***
 
 ### Velocidad
-
+* Hasta 7 Mbps de bajada
+* Hasta 1,088 Mbps de subida
 
 ***
 
@@ -30,7 +33,7 @@ Tecnología que se basa en ADSL, pero adaptada al usuario, es decir que este res
 ***
 
 ### Ventajas
-
+* Ajustar  la velocidad de transmisión de forma dinámica, de acuerdo a la longitud y a la calidad de la línea.
 
 ***
 
@@ -39,3 +42,5 @@ Tecnología que se basa en ADSL, pero adaptada al usuario, es decir que este res
 ***
 
 ### Referencias
+http://catarina.udlap.mx/u_dl_a/tales/documentos/lem/alcudia_l_ad/capitulo3.pdf
+https://www.globenetcorp.com/es/elblog/radsl-tecnologia-adaptable-dsl/
