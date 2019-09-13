@@ -12,9 +12,9 @@ La distancia máxima entre terminales en que se puede utilizar está entre 3 y 4
 ***
 
 ### Estandar
-ITU-T (G.991.2) de manera global
-ANSI (T1E1.4/2001-174) para Norte América
-ETSI (TS 101 524 Anexo E) para Europa
+* ITU-T (G.991.2) de manera global
+* ANSI (T1E1.4/2001-174) para Norte América
+* ETSI (TS 101 524 Anexo E) para Europa
 
 ***
 
