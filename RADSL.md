@@ -39,7 +39,7 @@ La tecnología RADSL permite una distancia máxima de 5.4 km.
 ***
 
 ### Desventajas
-
+* No todas las líneas pueden ofrecer este servicio (por ejemplo las que se encuentren en muy mal estado o a mucha distancia de la central)
 ***
 
 ### Referencias
