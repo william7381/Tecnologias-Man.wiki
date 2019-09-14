@@ -22,3 +22,11 @@ Dispositivo que se ubica en la central de la compañía o en la cabecera de la r
 
 * ### ONT (Optical Network Termination – Terminación de la red óptica):
 Dispositivo que se encuentra en la vivienda del abonado que permite recibir la información que proviene del OLT, usa distintos modos de conexión para permitir que el usuario pueda disfrutar varios servicios.
+
+* ### Fibra Optica:
+La fibra óptica como medio de transmisión actúa mediante un fenómeno conocido como refracción, comprendido como una fibra de vidrio capaz de conducir impulsos de luz que alcanzan los 300,000 km/s.
+
+* ### Cable Coaxial:
+Así mismo el cable coaxial, otro medio de transmisión de datos, está compuesto por una cubierta mallada para la reducción de emisiones eléctricas que causan interferencias. 
+
+* ### Cable Par Trenzado: 
