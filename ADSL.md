@@ -12,6 +12,8 @@ Generalmente para el envío de la información se establecen 3 canales:
 2. Servicio de datos: 25 KHz a 200 KHz habitualmente, salida de datos.
 3. Servicio de datos: 200 KHz a 1 MHz habitualmente, entrada de datos.
 
+Como mejora a los sistemas ADSL convencionales, se ha implementado ADSL2 y ADSL2+ se mejoran los mecanismos de modulación y los equipos técnicos de la red.
+
 ***
 
 ### Estandares
@@ -27,15 +29,27 @@ Generalmente para el envío de la información se establecen 3 canales:
 Recepción: 8 Mbps máximo
 Transmisión: 1 Mbps máximo
 
+ADSL2 y ADSL2+ alcanzar velocidades de hasta 12 Mbps y 24 Mbps de manera respectiva en distancias de hasta 9 Km.
+
 ***
 
 ### Arquitectura
 
+La red ADSL está compuesta por tres elementos:
+
+1. Modem: Permite la modulación y demodulación de los datos para entregarlos al dispositivo del cliente.
+2. Filtro: Separa las frecuencias para entregar por separado cada servicio en los distintos equipos, voz al aparato telefónico y datos al modem.
+3. DSLAM (Digital Subscriber Line Access Multiplexer, Multiplexor de acceso a línea de suscripción digital): Equipo que se encuentra en la central de la compañía y permite separar las frecuencias de los diferentes servicios que se ofrecen en la red.
 
 ***
 
 ### Infrestructura
 
+Para la implementación de ADSL se usan los siguientes dispositivos:
+
+* Cable Par trenzado
+* Cable Coaxial
+* Modem
 
 ***
 
@@ -55,3 +69,4 @@ Transmisión: 1 Mbps máximo
 ### Referencias
 
 * https://www.ecured.cu/ADSL
+* https://www.adslzone.net/adsl-faq.html
