@@ -4,7 +4,8 @@ Las líneas de suscripción digital, proporcionan una red digital de alta veloci
 * ### Abonado:
 Nombre con el que se identifica a un usuario que dispone de un contrato con una compañía para acceder a servicios de una red de telecomunicaciones.
 
-* ### Cable par trenzado: 
+* ### Cable par trenzado:
+Tipo de cable que esta compuesto por distintos hilos generalmente de cobre, que se encuentran trenzados en pares para reducir interferencias y conserva la estabilidad en las propiedades eléctricas del cable.
 
 * ### Medio guiado:
 Envío de datos por medio de cable mas no por medio inalámbrico.
