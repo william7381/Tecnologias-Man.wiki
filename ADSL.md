@@ -70,7 +70,7 @@ Para la implementación de ADSL se usan los siguientes dispositivos:
 
 ### Referencias
 
-* https://www.ecured.cu/ADSL
-* https://www.adslzone.net/adsl-faq.html
-* http://www.rnds.com.ar/articulos/052/RNDS_136W.pdf
-* https://www.ecured.cu/Modulaci%C3%B3n
+* ADSL (s.f.). Recuperado de https://www.ecured.cu/ADSL
+* Manual sobre ADSL y xDSL. Tipos de conexiones y diferencias (s.f.). Recuperado de https://www.adslzone.net/adsl-faq.html
+* Cable de par trenzado (s.f.). Recuperado de http://www.rnds.com.ar/articulos/052/RNDS_136W.pdf
+* Modulación (s.f.). Recuperado de https://www.ecured.cu/Modulaci%C3%B3n
