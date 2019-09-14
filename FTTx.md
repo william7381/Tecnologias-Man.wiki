@@ -68,3 +68,4 @@ Para realizar la conexión de una red por medio de esta tecnología, se pueden i
 
 * http://oa.upm.es/40682/1/TFG_HECTOR_BRIHUEGA_SEGURA.pdf
 * http://www.um.edu.uy/_upload/_descarga/web_descarga_179_CaractersticasgeneralesredfibrapticaalhogarFTTH.-VVAA.pdf
+* https://www.viavisolutions.com/es-es/red-optica-pasiva-pon
