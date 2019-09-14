@@ -20,16 +20,15 @@ WiMAX funciona bajo el estándar 802.16, a partir del cual se han realizado algu
 * 802.16c: Permite realizar interoperabilidad con otros protocolos.
 * 802.16d: Permite que se puedan adicionar puntos de acceso en la red.
 * 802.16e: A través del cual se implementa WiMAX móvil.
+* 802.16m: Ofrece velocidades de 1Gbps de manera fija y 100Mbps en móvil.
 
 ***
 
 ### Velocidad y Área de conexión
 
-WiMAX Fijo: Ofrece una cobertura amplia de hasta 30 Km.
+WiMAX Fijo: Ofrece una cobertura amplia de hasta 30 Km, con velocidades de 1 Gbps.
 
-WiMAX móvil: Cobertura de 5 Km.
-
-Brindan una tasa de transferencia de 70 Mbps proporcionando un soporte de movilidad que permite a los dispositivos conectados, utilizar la red cuando estos se desplacen hasta a 150 Km/h.
+WiMAX móvil: Cobertura de 5 Km, con velocidades de 100 Mbps.
 
 ***
 
