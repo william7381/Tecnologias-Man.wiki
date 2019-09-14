@@ -64,6 +64,6 @@ Para la utilización de un sistema WiMAX se requiere de dos elementos:
 
 ### Referencias
 
-* http://repositorio.unemi.edu.ec/bitstream/123456789/4393/1/Tesis%20Wimax.pdf
-* http://biblioteca2.ucab.edu.ve/anexos/biblioteca/marc/texto/AAS7467.pdf
-* http://recursostic.educacion.es/observatorio/web/es/equipamiento-tecnologico/redes/349-andres-lamelas-torrijos?format=pdf
+* Infante, B. A. (2012). Diseño de un Sistema de Red Inalámbrico basado en WiMAX para su aplicación en las instalaciones de la Universidad Católica Andrés Bello. Recuperado de http://biblioteca2.ucab.edu.ve/anexos/biblioteca/marc/texto/AAS7467.pdf
+* Piña Campoverde, L. W. Quevedo Silva. A. J. (2018). Análisis y diseño de una red  inalámbrica de alta velocidad basada en el estándar WIMAX (IEEE 802.16). Recuperado de http://repositorio.unemi.edu.ec/bitstream/123456789/4393/1/Tesis%20Wimax.pdf
+* Lamelas Torrijos, A. (2006). Aprende todo sobre WiMAX, un estándar de transmisión inalámbrica de datos. Recuperado de http://recursostic.educacion.es/observatorio/web/es/equipamiento-tecnologico/redes/349-andres-lamelas-torrijos?format=pdf
