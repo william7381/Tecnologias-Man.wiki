@@ -25,4 +25,7 @@ Dispositivo que se ubica en la central de la compañía o en la cabecera de la r
 Dispositivo que se encuentra en la vivienda del abonado que permite recibir la información que proviene del OLT, usa distintos modos de conexión para permitir que el usuario pueda disfrutar varios servicios.
 
 * ### Cable Coaxial:
-El cable coaxial es otro medio de transmisión de datos el cuál está compuesto por una cubierta mallada para la reducción de emisiones eléctricas que causan interferencias. 
+El cable coaxial es otro medio de transmisión de datos el cuál está compuesto por una cubierta mallada para la reducción de emisiones eléctricas que causan interferencias.
+
+* ### CMTS (Cable Modem Termination System, Sistema de Terminación de Cablemódems):
+Equipo de una compañía que ofrece servicios de tele comulaciones y que generalmente se encuentra ubicado en una cabecera de red, desde éste se ofrecen los distintos servicios a los abonados.
