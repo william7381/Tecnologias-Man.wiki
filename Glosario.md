@@ -14,7 +14,8 @@ Envío de datos por medio de cable mas no por medio inalámbrico.
 Es un medio guiado de transmisión de información, que ofrece una de las más altas velocidades a grandes distancias, de tal manera que sea posible el envío de información con un ancho de banda alto.
 La fibra óptica como medio de transmisión actúa mediante un fenómeno conocido como refracción, comprendido como una fibra de vidrio capaz de conducir impulsos de luz que alcanzan los 300,000 km/s.
 
-* ### PON (Passive Optical Network – Red óptica pasiva): 
+* ### PON (Passive Optical Network – Red óptica pasiva):
+Corresponde a una red de fibra óptica que mediante el uso de divisores (splitters) que permite la conexión entre un único punto y varios puntos finales que corresponden a los abonados, sin necesidad de alimentar eléctricamente la fibra o los divisores.
 
 * ### Splitter (Divisor Óptico Pasivo):
 Divide 1 señal de fibra óptica en varias señales que genera como salida, de tal manera que se ofrecen servicios a múltiples abonados por medio de una sola fibra ubicada en la cabecera.
