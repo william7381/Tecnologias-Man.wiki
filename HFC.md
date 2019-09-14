@@ -23,7 +23,7 @@ Brindan el servicio de televisión pagada o por suscripción, estas se dividen e
 
 ### Velocidad
 
-
+La tranferencia de datos puede alcanzar velocidades entre 100 a 200 Mbps.
 
 ***
 
@@ -41,7 +41,9 @@ Para la implementación de estas redes se usa:
 
 * Fibra Óptica.
 * Cable Coaxial.
+* Cable Ethernet.
 * CMTS.
+* Nodo HFC: Dispositivo ubicado en las cabeceras locales, se encarga de convertir frecuencias analógicas (cable coaxial) a señales digitales (fibra óptica) y viceversa.
 
 ***
 
@@ -63,3 +65,4 @@ Para la implementación de estas redes se usa:
 
 * http://profesores.elo.utfsm.cl/~agv/elo322/1s08/project/JuanCartajena.pdf
 * http://redes150432.blogspot.com/
+* https://www.rastreator.com/telefonia/articulos-destacados/tecnologia-hfc-combinacion-cable-y-fibra.aspx
