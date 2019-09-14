@@ -63,6 +63,6 @@ Para la implementación de estas redes se usa:
 
 ### Referencias
 
-* http://profesores.elo.utfsm.cl/~agv/elo322/1s08/project/JuanCartajena.pdf
-* http://redes150432.blogspot.com/
-* https://www.rastreator.com/telefonia/articulos-destacados/tecnologia-hfc-combinacion-cable-y-fibra.aspx
+* Redes HFC. (2012). Recuperado de http://redes150432.blogspot.com/
+* Cartagena, Juan. (2007). Redes HFC (Hibrid Fiber-Coaxial) y sus vulnerabilidades. Recuperado de http://profesores.elo.utfsm.cl/~agv/elo322/1s08/project/JuanCartajena.pdf
+* Tecnología HFC, la unión del cable y la fibra. (2019). Recuperado de https://www.rastreator.com/telefonia/articulos-destacados/tecnologia-hfc-combinacion-cable-y-fibra.aspx
