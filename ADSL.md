@@ -12,6 +12,8 @@ Generalmente para el envío de la información se establecen 3 canales:
 2. Servicio de datos: 25 KHz a 200 KHz habitualmente, salida de datos.
 3. Servicio de datos: 200 KHz a 1 MHz habitualmente, entrada de datos.
 
+La tecnología ADSL utiliza la modulación para la transmisión simultanea de varios servicios por un único cable.
+
 Como mejora a los sistemas ADSL convencionales, se ha implementado ADSL2 y ADSL2+ se mejoran los mecanismos de modulación y los equipos técnicos de la red.
 
 ***
