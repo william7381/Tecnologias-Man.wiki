@@ -25,7 +25,7 @@ Brindan el servicio de televisión pagada o por suscripción, estas se dividen e
 
 ### Arquitectura
 
-![imagen](https://user-images.githubusercontent.com/20173159/64640789-56892e80-d3d0-11e9-8936-5c7cfdcd17be.png)
+![imagen](https://user-images.githubusercontent.com/20173159/64902872-3a59eb80-d675-11e9-94a7-38bbe2729444.png)
 
 ***
 
@@ -44,3 +44,5 @@ Brindan el servicio de televisión pagada o por suscripción, estas se dividen e
 ***
 
 ### Referencias
+
+* 
