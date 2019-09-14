@@ -11,11 +11,6 @@ Hace referencia a una red que permite mejorar el sistema CATV, incorporando tant
 
 Brindan el servicio de televisión pagada o por suscripción, estas se dividen en dos: las redes que poseen coaxial completamente y las redes híbridas es decir fibra y coaxial.
 
-En este sentido la fibra óptica como medio de transmisión actúa mediante un fenómeno conocido como refracción, comprendido como una fibra de vidrio capaz de conducir impulsos de luz que alcanzan los 300,000 km/s.
-
-Así mismo el cable coaxial, otro medio de transmisión de datos, está compuesto por una cubierta mallada para la reducción de emisiones eléctricas que causan interferencias. 
-
-
 ***
 
 ### Estandar
