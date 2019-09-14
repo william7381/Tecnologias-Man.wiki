@@ -66,6 +66,6 @@ Para realizar la conexión de una red por medio de esta tecnología, se pueden i
 
 ### Referencias
 
-* http://oa.upm.es/40682/1/TFG_HECTOR_BRIHUEGA_SEGURA.pdf
-* http://www.um.edu.uy/_upload/_descarga/web_descarga_179_CaractersticasgeneralesredfibrapticaalhogarFTTH.-VVAA.pdf
-* https://www.viavisolutions.com/es-es/red-optica-pasiva-pon
+* Red óptica pasiva (PON) (s.f.). Recuperado de https://www.viavisolutions.com/es-es/red-optica-pasiva-pon
+* Brihuega Segura, H. (2016). Despliegue de la tecnología de fibra óptica hasta la vivienda. Recuperado de http://oa.upm.es/40682/1/TFG_HECTOR_BRIHUEGA_SEGURA.pdf
+* Abreu, M. Castagna, A. Cristiani, P. Zunino, P. Roldós, E. Sandler, Gustavo. (2009). Características Generales De Una Red De Fibra Óptica Al Hogar (FTTH). Recuperado de http://www.um.edu.uy/_upload/_descarga/web_descarga_179_CaractersticasgeneralesredfibrapticaalhogarFTTH.-VVAA.pdf
