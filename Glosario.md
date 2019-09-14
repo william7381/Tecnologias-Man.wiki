@@ -2,7 +2,7 @@
 Las líneas de suscripción digital, proporcionan una red digital de alta velocidad para el envío de servicios integrados que comunican a la compañía que los ofrece, con el área donde están ubicados los abonados, sin embargo, para el enlace local entre el abonado y la red se sigue implementando una línea analógica con cable par entrelazado con ancho de banda potencial de 1 MHz o más.
 
 * ### Abonado:
-
+Nombre con el que se identifica a un usuario que dispone de un contrato con una compañía para acceder a servicios de una red de telecomunicaciones.
 
 * ### Cable par trenzado: 
 
@@ -11,6 +11,7 @@ Envío de datos por medio de cable mas no por medio inalámbrico.
 
 * ### Fibra óptica:
 Es un medio guiado de transmisión de información, que ofrece una de las más altas velocidades a grandes distancias, de tal manera que sea posible el envío de información con un ancho de banda alto.
+La fibra óptica como medio de transmisión actúa mediante un fenómeno conocido como refracción, comprendido como una fibra de vidrio capaz de conducir impulsos de luz que alcanzan los 300,000 km/s.
 
 * ### PON (Passive Optical Network – Red óptica pasiva): 
 
@@ -23,10 +24,5 @@ Dispositivo que se ubica en la central de la compañía o en la cabecera de la r
 * ### ONT (Optical Network Termination – Terminación de la red óptica):
 Dispositivo que se encuentra en la vivienda del abonado que permite recibir la información que proviene del OLT, usa distintos modos de conexión para permitir que el usuario pueda disfrutar varios servicios.
 
-* ### Fibra Optica:
-La fibra óptica como medio de transmisión actúa mediante un fenómeno conocido como refracción, comprendido como una fibra de vidrio capaz de conducir impulsos de luz que alcanzan los 300,000 km/s.
-
 * ### Cable Coaxial:
-Así mismo el cable coaxial, otro medio de transmisión de datos, está compuesto por una cubierta mallada para la reducción de emisiones eléctricas que causan interferencias. 
-
-* ### Cable Par Trenzado: 
+El cable coaxial es otro medio de transmisión de datos el cuál está compuesto por una cubierta mallada para la reducción de emisiones eléctricas que causan interferencias. 
