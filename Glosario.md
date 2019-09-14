@@ -29,3 +29,11 @@ El cable coaxial es otro medio de transmisión de datos el cuál está compuesto
 
 * ### CMTS (Cable Modem Termination System, Sistema de Terminación de Cablemódems):
 Equipo de una compañía que ofrece servicios de tele comulaciones y que generalmente se encuentra ubicado en una cabecera de red, desde éste se ofrecen los distintos servicios a los abonados.
+
+* ### Velocidad Simétrica:
+Un sistema de trasferencia de datos es simétrico cuando este ofrece la misma velocidad tanto de subida como de bajada.
+
+* ### Velocidad Asimétrica:
+Un sistema de trasferencia de datos es asimétrico cuando este ofrece una velocidad distinta de subida como de bajada, donde la velocidad de bajada es superior debido a que los abonados bajan muchos más datos de los que suben a la red.
+
+* ### Modulación:
