@@ -39,3 +39,4 @@ Un sistema de trasferencia de datos es simétrico cuando este ofrece la misma ve
 Un sistema de trasferencia de datos es asimétrico cuando este ofrece una velocidad distinta de subida como de bajada, donde la velocidad de bajada es superior debido a que los abonados bajan muchos más datos de los que suben a la red.
 
 * ### Modulación:
+Técnica mediante la cual se modifica una señal que se desea enviar, con respecto a otra distinta, con el fin de alterarla permitiendo por un mismo cable se logren enviar distintas señales (servicios) sin que interfieran entre sí.
