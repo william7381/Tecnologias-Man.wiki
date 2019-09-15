@@ -29,6 +29,10 @@ La tecnología RADSL permite una distancia máxima de 7 km.
 ***
 
 ### Infrestructura
+La red RADSL está compuesta por los elementos:
+
+* Modem o router.
+* Par trenzado.
 
 
 ***
