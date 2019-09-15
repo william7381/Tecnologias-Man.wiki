@@ -7,7 +7,7 @@
 
 WiMAX es una tecnología basada en el estándar 802.16 que provee conexión inalámbrica en áreas metropolitanas, el organismo encargado de verificar el cumplimiento de estándares y operación de equipos es el WiMAX fórum.
 
-WIMAX es una marca de certificación para los poductos que superan los controles de conformidad e interoperabilidad para los estándares de la familia 802.16.
+WiMAX es una marca de certificación para los productos que superan los controles de conformidad e interoperabilidad para los estándares de la familia 802.16.
 
 ***
 
