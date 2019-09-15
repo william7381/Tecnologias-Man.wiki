@@ -29,7 +29,7 @@ Como se comentó antes, la reflexión en las señales de alta frecuencia es enor
 
 ### Infraestructura
 
-https://github.com/william7381/Tecnologias-Man/issues/6#issue-493791591
+![image](https://user-images.githubusercontent.com/27152597/64928194-5c20b300-d7da-11e9-91a9-6113fa076ceb.png)
 
 ***
 
