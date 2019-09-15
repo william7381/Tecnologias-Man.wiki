@@ -29,7 +29,11 @@ HDSL está centrado en la transmisión simétrica de 2 Mbps en distancias de úl
 ***
 
 ### Infrestructura
+Para la implementación de ADSL se usan los siguientes dispositivos:
 
+* Cable Par trenzado
+* Cable Coaxial
+* Modem
 
 ***
 
