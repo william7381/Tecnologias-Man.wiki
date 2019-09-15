@@ -16,4 +16,4 @@ de área metropolitana o WirelessMAN
 *** 
 
 ### Referencias
-http://bibing.us.es/proyectos/abreproy/11435/fichero/Documentaci%C3%B3n+%252F07+-+Capitulo+3+-+La+Norma+IEEE+802.pdf
+Bibing.us.es. La norma IEEE 802.16. [online] Available at: http://bibing.us.es/proyectos/abreproy/11435/fichero/Documentaci%C3%B3n+%252F07+-+Capitulo+3+-+La+Norma+IEEE+802.pdf 
