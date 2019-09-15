@@ -5,7 +5,7 @@
 
 ### Descripción
 
-Hace referencia a una red que permite mejorar el sistema CATV, incorporando tanto fibra óptica como cable coaxial para crear una red de banda ancha para trasmitir servicios como Televisión, Internet y Telefonía.
+Hace referencia a una red que permite mejorar el sistema CATV, incorporando tanto fibra óptica como cable coaxial para crear una red de banda ancha para transmitir servicios como Televisión, Internet y Telefonía.
 
 Las zonas donde se ofrecen los servicios se dividen en grupos de 500 a 2000 viviendas, a lo que se conoce como nodos; la señal es transmitida hasta estos sitios por fibra óptica y desde este se usa cable coaxial para conectar a los abonados.
 
