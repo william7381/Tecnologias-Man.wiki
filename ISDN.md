@@ -52,8 +52,6 @@ telefónico existente.
 ***
 
 ### Referencias
-http://www.revista.unam.mx/vol.5/num10/art71/popups/popup16.htm
+Scribd. (2014). Qué es ISDN | Red de computadoras | Telecomunicaciones. [online] Available at: https://es.scribd.com/document/134776196/Que-es-ISDN https://www.ecured.cu/RDSI Referencias Generales Behrouz A. Forouzan. (2002). (2a. ed.). Transmisión de datos y redes de comunicaciones. España: Mcgraw-Hill. Behrouz A. Forouzan. (2007). (4a. ed.). Data communications and networking. New York: Mcgraw-Hill. Tanenbaum. A. S. (2003). (4a. ed.). Redes de computadoras. México: Pearson Educación. Pages 14 Find a Page… Home ADSL FTTx Glosario HDSL HFC IEEE 802.16 (DQDB) ISDN LMDS RADSL SDSL SMDS VDSL WiMAX Add a custom sidebar Clone this wiki locally.
 
-https://es.scribd.com/document/134776196/Que-es-ISDN
-
-https://www.ecured.cu/RDSI
+Ecured.cu. (2016). RDSI. [online] Available at: https://www.ecured.cu/RDSI.
