@@ -31,7 +31,7 @@ La transferencia de datos puede alcanzar velocidades entre 100 a 200 Mbps.
 
 ![imagen](https://user-images.githubusercontent.com/20173159/64902889-68d7c680-d675-11e9-8fed-4fdbb9375765.png)
 
-La información es enviada por medio de fibra óptica desde una cabecera regional hacia una local (como las ciudades), desde donde se reparte la señal hacia distintos nodos que retransmiten los datos mediante cable coaxial a los distintos abonados.
+La información es enviada por medio de fibra óptica desde una cabecera regional hacia una local (como las ciudades), a partir de aquí, la señal se transmite a los distintos nodos que envían los datos mediante cable coaxial a los abonados.
 
 ***
 
