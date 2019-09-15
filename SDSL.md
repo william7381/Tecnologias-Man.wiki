@@ -44,5 +44,5 @@ La distancia máxima para esta tecnología es de 3km.
 ***
 
 ### Referencias
-https://es.wikipedia.org/wiki/SDSL
-https://www.nfon.com/es/servicio/base-de-conocimiento/base-de-conocimiento-destacar/sdsl-shdsl
+Es.wikipedia.org. (2011). SDSL. [online] Available at: https://es.wikipedia.org/wiki/SDSL.
+ES, N. (2017). SDSL y SHDSL | NFON Base de Conocimientos ES. [online] Nfon.com. Available at: https://www.nfon.com/es/servicio/base-de-conocimiento/base-de-conocimiento-destacar/sdsl-shdsl.
