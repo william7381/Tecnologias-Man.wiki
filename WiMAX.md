@@ -34,7 +34,7 @@ WiMAX móvil: Cobertura de 5 Km, con velocidades de 100 Mbps.
 
 ### Arquitectura
 
-La conexión con los distintos dispositivos que requieran utilizar a la red se realiza por medio de una estación base, donde una antena proporciona la señal inalámbrica a la cual podrán conectarse distintos dispositivos ubicados a grandes distancias.
+La conexión con los distintos dispositivos que requieran utilizar la red se realiza por medio de una estación base, donde una antena proporciona la señal inalámbrica a la cual podrán conectarse distintos dispositivos ubicados a grandes distancias.
 
 ***
 
