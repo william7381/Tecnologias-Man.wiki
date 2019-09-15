@@ -54,5 +54,6 @@ Para la implementación de ADSL se usan los siguientes dispositivos:
 
 ### Referencias
 
-https://www.lawebdelprogramador.com/diccionario/1903-HDSL.html
-http://deevelopergato.blogspot.com/2015/03/hdls.html
+Lawebdelprogramador.com. (n.d.). Definición de HDSL. [online] Available at: https://www.lawebdelprogramador.com/diccionario/1903-HDSL.html.
+
+Alvarez, S. (2015). HDSL. [online] Deevelopergato.blogspot.com. Available at: http://deevelopergato.blogspot.com/2015/03/hdls.html.
