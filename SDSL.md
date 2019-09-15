@@ -29,6 +29,10 @@ La distancia máxima para esta tecnología es de 3km.
 
 ### Infrestructura
 
+* Modem o router.
+* Par trenzado.
+* Cable coaxial
+
 
 ***
 
