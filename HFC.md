@@ -23,7 +23,7 @@ Brindan el servicio de televisión pagada o por suscripción, estas se dividen e
 
 ### Velocidad
 
-La tranferencia de datos puede alcanzar velocidades entre 100 a 200 Mbps.
+La transferencia de datos puede alcanzar velocidades entre 100 a 200 Mbps.
 
 ***
 
