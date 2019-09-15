@@ -47,5 +47,5 @@ La red RADSL está compuesta por los elementos:
 ***
 
 ### Referencias
-http://catarina.udlap.mx/u_dl_a/tales/documentos/lem/alcudia_l_ad/capitulo3.pdf
-https://www.globenetcorp.com/es/elblog/radsl-tecnologia-adaptable-dsl/
+Catarina.udlap.mx. (n.d.). [online] Available at: http://catarina.udlap.mx/u_dl_a/tales/documentos/lem/alcudia_l_ad/capitulo3.pdf.
+Globenet International. (2016). RADSL y su capacidad adaptativa - Globenet International. [online] Available at: https://www.globenetcorp.com/es/elblog/radsl-tecnologia-adaptable-dsl/.
