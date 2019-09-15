@@ -29,7 +29,7 @@ telefónico existente.
 ***
 
 ### Arquitectura
-
+![image](https://user-images.githubusercontent.com/38051232/64927666-51165480-d7d3-11e9-842d-b9e62afc1c11.png)
 
 ***
 
