@@ -33,6 +33,7 @@ La red RADSL está compuesta por los elementos:
 
 * Modem o router.
 * Par trenzado.
+* Cable coaxial
 
 
 ***
