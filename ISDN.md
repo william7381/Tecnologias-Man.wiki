@@ -27,8 +27,7 @@ telefónico existente.
 56 Kbps
 
 ***
-
-### Arquitectura
+### Infrestructura
 ![image](https://user-images.githubusercontent.com/38051232/64927666-51165480-d7d3-11e9-842d-b9e62afc1c11.png)
 
 * Equipo terminal 2 (ET2). Representa los dispositivos no compatibles con RDSI: teléfonos analógicos, computadoras personales, terminales con interfaz V.35, etc.
@@ -36,11 +35,6 @@ telefónico existente.
 * Equipo terminal 1 (ET1). Representa un equipo terminal compatible con RDSI.
 * Equipo de terminación de red 2 (TR2). Incluye las funciones de conmutación y de concentración de las líneas RDSI en los locales del usuario. Por ejemplo, la central de usuario, PBX, puede ser un TR2, siempre que sea compatible con RDSI.
 * Equipo de terminación de red 1 (TR1). Sirve para acoplar los equipos de usuario al bucle local de transmisión que conecta a éste con la central de conmutación externa de la red RDSI.
-
-***
-
-### Infrestructura
-
 
 ***
 
