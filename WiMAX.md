@@ -15,7 +15,7 @@ WiMAX es una marca de certificación para los productos que superan los controle
 
 WiMAX funciona bajo el estándar 802.16, a partir del cual se han realizado algunas modificaciones para mejorar las prestaciones de esta tecnología:
 
-* 802.16a: Es la primera versión del estándar para WiMAX, a través del cual se especifica que no se requiere liana de vista y permite el uso de frecuencias de 2 a 11 GHz.
+* 802.16a: Es la primera versión del estándar para WiMAX, a través del cual se especifica que no se requiere línea de vista y permite el uso de frecuencias de 2 a 11 GHz.
 * 802.16b: Mejora la calidad de servicio haciendo de WiMAX un sistema más robusto y con mayor estabilidad.
 * 802.16c: Permite realizar interoperabilidad con otros protocolos.
 * 802.16d: Permite que se puedan adicionar puntos de acceso en la red.
