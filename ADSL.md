@@ -5,7 +5,7 @@
 
 ### Descripción
 
-Es un tipo de linea de suscripción digital de tipo asimétrica, lo que significa que el ancho de banda de subido es mayor al de bajada, ya que para los abonados es aconsejable la descargar de archivos que la subida de los mismos ya que esta última es menos habitual.
+Es un tipo de línea de suscripción digital de tipo asimétrica, lo que significa que el ancho de banda de subida es mayor al de bajada, ya que para los abonados es aconsejable la descargar de archivos que la subida de los mismos ya que esta última es menos habitual.
 
 Generalmente para el envío de la información se establecen 3 canales:
 1. Servicio de voz, conocido como POST: 0 a 25 KHz habitualmente, de los cuales se usan 4 KHz, ya que el resto sirve como separador entre el actual canal de voz y el canal de datos.
