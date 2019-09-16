@@ -1,6 +1,6 @@
 ### Nombre
 
-* Ingres: Very High Bit Rate Digital Subscriber Line
+* Ingles: Very High Bit Rate Digital Subscriber Line
 * Español: Línea de suscripción digital de muy alta tasa de bits
 
 ### Descripción
