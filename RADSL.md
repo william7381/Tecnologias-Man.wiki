@@ -22,12 +22,6 @@ La tecnología RADSL permite una distancia máxima de 7 km.
 * Hasta 1,088 Mbps de subida
 
 ***
-
-### Arquitectura
-
-
-***
-
 ### Infrestructura
 La red RADSL está compuesta por los elementos:
 
