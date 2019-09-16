@@ -22,11 +22,6 @@ La distancia máxima para esta tecnología es de 3km.
 
 ***
 
-### Arquitectura
-
-
-***
-
 ### Infrestructura
 
 * Modem o router.
