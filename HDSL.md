@@ -23,11 +23,6 @@ La distancia máxima entre terminales en que se puede utilizar está entre 3 y 4
 HDSL está centrado en la transmisión simétrica de 2 Mbps en distancias de última milla.
 ***
 
-### Arquitectura
-
-
-***
-
 ### Infrestructura
 Para la implementación de ADSL se usan los siguientes dispositivos:
 
