@@ -5,7 +5,7 @@
 
 ### Descripción
 
-Fue un servicio sin conexión utilizado para conectar LAN, MAN y WAN para intercambiar datos, a principios de la década de 1990. SMDS fue desarrollado por Bellcore como un servicio provisional hasta que el modo de transferencia asíncrono maduró.
+Fue un servicio utilizado para conectar LAN, MAN y WAN para intercambiar datos, a principios de la década de 1990. SMDS fue desarrollado por Bellcore como un servicio provisional hasta que el modo de transferencia asíncrono maduró.
 
 ***
 
