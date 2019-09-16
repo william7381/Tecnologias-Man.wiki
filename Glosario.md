@@ -30,7 +30,7 @@ Dispositivo que se encuentra en la vivienda del abonado que permite recibir la i
 El cable coaxial es otro medio de transmisión de datos el cuál está compuesto por una cubierta mallada para la reducción de emisiones eléctricas que causan interferencias.
 
 * ### CMTS (Cable Modem Termination System, Sistema de Terminación de Cablemódems):
-Equipo de una compañía que ofrece servicios de tele comulaciones y que generalmente se encuentra ubicado en una cabecera de red, desde éste se ofrecen los distintos servicios a los abonados.
+Equipo de una compañía que ofrece servicios de tele comunicaciones y que generalmente se encuentra ubicado en una cabecera de red, desde éste se ofrecen los distintos servicios a los abonados.
 
 * ### Velocidad Simétrica:
 Un sistema de trasferencia de datos es simétrico cuando este ofrece la misma velocidad tanto de subida como de bajada.
