@@ -5,7 +5,7 @@
 
 ### Descripción
 
-Es similar a ADSL, permite usar en distancias cortas (definidas de 300 a 1800 metros), una combinación de cable coaxial, fibra óptica y par trenzado.
+Es similar a ADSL, pero diseñadas para distancias cortas (definidas de 300 a 1800 metros), usando una combinación de cable coaxial, fibra óptica y par trenzado.
 
 ***
 
