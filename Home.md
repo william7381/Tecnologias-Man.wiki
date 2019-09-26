@@ -18,3 +18,7 @@ Para la implementación de las redes metropolitanas se han diseñado un conjunto
 Uno de las tecnologías más usadas, corresponde a la familia de xDSL que se dividen en simétricas y asimétricas y cuyas diferencias de velocidad y distancia de entrega de servicios, se presenta a continuación:
 
 ![imagen](https://user-images.githubusercontent.com/20173159/64910529-fb5f8080-d6dc-11e9-9b1c-344159ac7ad8.png)
+
+Otra tecnología para la trasmisión de internet es PLC (Power line communication), la cual permite él envió de la información mediante el cableado de la red eléctrica, permitiendo alcanzar velocidades de 27 Mbps bajada, 18 Mbps subida y llegando a un valor muy superior con los nuevos avances en dicha tecnología, en la siguiente imagen se puede ver un esquema de la red:
+
+![imagen](https://user-images.githubusercontent.com/20173159/65651580-71fd5780-dfd4-11e9-9d0e-6af8e2c7c61f.png)
